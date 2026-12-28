@@ -1,0 +1,16 @@
+﻿Item ID,Item Photo,Title,Description,Category,Age,Condition,Price,Currency
+item_001,images/item_001.jpg,Used 50 kg Weightlifting Set,"Used 50 kg weightlifting set with a barbell, adjustable dumbbells, and multiple weight plates.",Sports Equipment,3,4,300,ILS
+item_002,images/item_002.jpg,York Patrol 80100 Treadmill,"Used York Patrol 80100 treadmill for home exercise, with console and running belt.",Sports Equipment,5,4,1000,ILS
+item_003,images/item_003.jpg,Weider Weight Bench with Weights,Used Weider weight bench with barbell supports and weights.,Sports Equipment,6,4,100,USD
+item_004,images/item_004.jpg,MacBook Pro 14-inch M1 Pro (2021),"Used Apple MacBook Pro 14-inch with M1 Pro, 16GB RAM, 512GB SSD, silver; seller reports 90% battery health and 220 cycles.",Electronics,5,4,2650,ILS
+item_005,images/item_005.jpg,iPhone 15 256GB Blue,"Used Apple iPhone 15, blue, with 256GB storage.",Electronics,3,5,1700,ILS
+item_006,images/item_006.jpg,Used Core i3 Desktop Computer,"Used Intel Core i3 desktop computer, pictured with a monitor and keyboard.",Electronics,1,3,400,ILS
+item_007,images/item_007.jpg,SUPER INGCO 105-Piece Tool Set,"Used INGCO 105-piece tool set in a plastic carry case, containing assorted hand tools, sockets and bits.",Tools,2,5,500,ILS
+item_008,images/item_008.jpg,DEWALT DCS369 Reciprocating Saw,Used DEWALT DCS369 20V cordless reciprocating saw with heavy scratches and visible wear; battery not shown.,Tools,4,2,85,USD
+item_009,images/item_009.jpg,RIDGID GEN5X 18V Drill - For Parts,Used RIDGID GEN5X 18V cordless drill with visible wear; listed as non-working for parts or repair.,Tools,7,1,10,USD
+item_010,images/item_010.jpg,Used Oak-Veneer Office Desk,Used 1.8 m oak-veneer office desk; seller reports that a damaged part was repaired and reinforced.,Furniture,5,3,180,JOD
+item_011,images/item_011.jpg,Used Sofa Set with Coffee Table,"Used upholstered sofa set with coffee table, gray upholstery and maroon cushions.",Furniture,2,4,2800,ILS
+item_012,images/item_012.jpg,TV Table and Side Tables Set,"Used dark beechwood TV table, side tables and coffee table with visible surface scratches.",Furniture,5,3,1800,ILS
+item_013,images/item_013.jpg,Kia Picanto 2016,"Used black Kia Picanto, model year 2016, with visible exterior signs of use.",Vehicles,10,4,36000,ILS
+item_014,images/item_014.jpg,Hyundai Tucson 2012,"Used Hyundai Tucson 2012 diesel SUV with automatic transmission; seller reports engine wear, but vehicle is running.",Vehicles,14,2,36000,ILS
+item_015,images/item_015.jpg,Used Master Electric Bicycle,Used Master electric bicycle; seller mentions approximately one year of ownership and about 4600 km travelled.,Vehicles,1,4,3000,ILS

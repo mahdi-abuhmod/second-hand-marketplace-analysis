@@ -19,6 +19,15 @@ We worked on:
 - Creating visualizations and interpreting patterns in the data.
 - Documenting the limitations of the dataset.
 
+## Files
+
+- [Phase 1 — item data](phase-1-data-collection/1232703.csv) and [photos](phase-1-data-collection/images/)
+- [Phase 2 — analysis notebook](phase-2-data-analysis/assignment2_analysis.ipynb)
+- [Raw dataset](phase-2-data-analysis/marketplace_raw.csv) and [cleaned dataset](phase-2-data-analysis/marketplace_cleaned.csv)
+- [Assignment 2 report](phase-2-data-analysis/assignment2_report.pdf)
+
+The submitted notebook and datasets are preserved as originally submitted. Some earlier data integration steps refer to course files or scripts that are not included here.
+
 ## Tools
 
 Python, Jupyter Notebook, pandas, NumPy and Matplotlib.
